@@ -1,0 +1,10 @@
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.exe.config
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.exe
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.pdb
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.AssemblyReference.cache
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.CoreCompileInputs.cache
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.exe
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.pdb
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\bin\Debug\ClassLibrary1.dll
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\bin\Debug\ClassLibrary1.pdb
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleA.88426B56.Up2Date

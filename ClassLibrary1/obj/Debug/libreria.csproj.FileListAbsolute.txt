@@ -1,0 +1,6 @@
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\bin\Debug\ClassLibrary1.dll
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\bin\Debug\ClassLibrary1.pdb
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\obj\Debug\libreria.csproj.AssemblyReference.cache
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\obj\Debug\libreria.csproj.CoreCompileInputs.cache
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\obj\Debug\ClassLibrary1.dll
+C:\Users\dales\OneDrive\Desktop\teoria\practica\practica 1\ConsoleApp3\ClassLibrary1\obj\Debug\ClassLibrary1.pdb
